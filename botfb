@@ -1,0 +1,6 @@
+- name: Deploy Script to Bunny Edge Scripting
+  uses: BunnyWay/actions/deploy-script@main
+  with:
+    script_id: 70445
+    file: "script.ts"
+
